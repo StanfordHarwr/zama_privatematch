@@ -6,6 +6,7 @@ import {ZamaEthereumConfig} from "@fhevm/solidity/config/ZamaConfig.sol";
 
 /// @title PrivateMatch – Encrypted matching using FHEVM
 /// @notice Stores encrypted user profiles and computes mutual match in ciphertext; only reveals success to both parties
+/// @dev Uses FHEVM for fully homomorphic encryption operations
 contract PrivateMatch is ZamaEthereumConfig {
     struct EncProfile {
         euint32 age;
