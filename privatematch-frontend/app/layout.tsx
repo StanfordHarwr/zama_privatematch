@@ -1,6 +1,9 @@
 import "./globals.css";
 
-export const metadata = { title: 'PrivateMatch', description: 'FHE Encrypted Matching dApp' };
+export const metadata = {
+  title: 'PrivateMatch',
+  description: 'FHE Encrypted Matching dApp'
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
