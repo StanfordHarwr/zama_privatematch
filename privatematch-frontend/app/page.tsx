@@ -7,6 +7,7 @@ export default function Page() {
         <div>
           <h1 className="text-4xl font-bold text-white mb-3">PrivateMatch</h1>
           <p className="text-slate-100 text-lg">Encrypted matching using FHE. Only reveal success.</p>
+          <p className="text-slate-300 text-sm mt-2">Built with FHEVM by Zama</p>
         </div>
         <a className="btn btn-primary inline-block" href="/profile/">Get Started</a>
       </div>
