@@ -19,6 +19,7 @@ describe("PrivateMatch", function () {
       console.warn("This test suite runs only on mock FHEVM (localhost hardhat)");
       this.skip();
     }
+    // Deploy fresh contract instance for each test
 
     const factory = await ethers.getContractFactory("PrivateMatch");
     const c = await factory.deploy();
