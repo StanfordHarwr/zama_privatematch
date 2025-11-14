@@ -16,7 +16,3 @@ const func: DeployFunction = async function (hre: HardhatRuntimeEnvironment) {
 export default func;
 func.id = "deploy_private_match"; // id required to prevent reexecution
 func.tags = ["PrivateMatch"];
-
-
-
-
