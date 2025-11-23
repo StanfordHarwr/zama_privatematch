@@ -31,11 +31,12 @@ zama_privatematch/
 
 ## Technology Stack
 
-- **Smart Contracts**: Solidity 0.8.27 with FHEVM v0.9
+- **Smart Contracts**: Solidity 0.8.27 with FHEVM v0.9.1
 - **Frontend**: Next.js 14.2.15 (static export)
 - **Encryption**: FHEVM (Fully Homomorphic Encryption Virtual Machine)
 - **Relayer SDK**: @zama-fhe/relayer-sdk v0.3.0-5
 - **Mock Utils**: @fhevm/mock-utils v0.3.0-1 (for local development)
+- **Hardhat Plugin**: @fhevm/hardhat-plugin v0.3.0-1
 - **Styling**: Tailwind CSS with Glassmorphism theme
 - **Wallet**: MetaMask/EIP-6963 support
 
